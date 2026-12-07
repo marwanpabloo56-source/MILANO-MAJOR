@@ -332,3 +332,5 @@ footer{margin-top:34px;border-top:1px solid var(--line);background:linear-gradie
   .hero-h .w{opacity:1;transform:none}
   .hero-p,.hero-cta,.hero-meta{opacity:1}
 }
+
+@media (max-width:899px){.scroll-cue{display:none}}

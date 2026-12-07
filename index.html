@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08080A">
+<meta name="color-scheme" content="dark">
+<title>عمدة ميلانو | عجينة إيطالي مخمرة، صوص طماطم مطبوخ على نار هادية، وموزاريلا بتسيح. والبرجر لحمة بلدي مش مجمدة.</title>
+<meta name="description" content="منيو عمدة ميلانو في المرج: بيتزا إيطالي، برجر، ساندوتشات وباستا. اطلب من الموقع والأوردر يوصل واتساب المطعم.">
+<meta property="og:title" content="عمدة ميلانو | عجينة إيطالي مخمرة، صوص طماطم مطبوخ على نار هادية، وموزاريلا بتسيح. والبرجر لحمة بلدي مش مجمدة.">
+<meta property="og:description" content="منيو عمدة ميلانو في المرج: بيتزا إيطالي، برجر، ساندوتشات وباستا. اطلب من الموقع والأوردر يوصل واتساب المطعم.">
+<meta property="og:image" content="hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --accent:#7C5CFF;
+  --accent-2:#B39DFF;
+  --bg:#08080A;
+  --bg-2:#0F0F13;
+  --card:#141418;
+  --line:rgba(255,255,255,.08);
+  --text:#F6F4EF;
+  --muted:#9C9CA6;
+  --radius:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  line-height:1.6;overflow-x:hidden;
+  padding-bottom:96px;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:fixed;inset-inline:0;top:0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;
+  background:linear-gradient(180deg,rgba(8,8,10,.92),rgba(8,8,10,0));
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{
+  width:40px;height:40px;border-radius:12px;flex:0 0 auto;
+  display:grid;place-items:center;font-weight:900;font-size:17px;color:#0B0B0D;
+  background:linear-gradient(140deg,var(--accent),var(--accent-2));
+  box-shadow:0 6px 18px -6px var(--accent);
+}
+.brand-name{font-weight:800;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-sub{font-size:11px;color:var(--muted);margin-top:-3px}
+.top-call{
+  display:flex;align-items:center;gap:7px;flex:0 0 auto;
+  padding:9px 14px;border-radius:999px;font-weight:800;font-size:13px;
+  background:var(--accent);color:#0A0A0C;
+  box-shadow:0 8px 24px -10px var(--accent);
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;transform:scale(1.04)}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(120% 80% at 70% 0%,transparent 20%,rgba(8,8,10,.55) 60%,var(--bg) 92%),
+    linear-gradient(180deg,rgba(8,8,10,.55) 0%,rgba(8,8,10,.25) 35%,rgba(8,8,10,.92) 88%,var(--bg) 100%);
+}
+.hero-inner{position:relative;z-index:2;padding:0 20px 34px;width:min(1120px,100%);margin-inline:auto}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:7px 13px;border-radius:999px;font-size:12px;font-weight:700;
+  background:rgba(255,255,255,.07);border:1px solid var(--line);
+  backdrop-filter:blur(6px);color:#EDEBE6;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:#31D07A;box-shadow:0 0 0 4px rgba(49,208,122,.16)}
+.hero h1{
+  margin:14px 0 6px;font-size:clamp(34px,9vw,62px);line-height:1.06;font-weight:900;letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{margin:0;color:#CFCDC7;font-size:clamp(14px,4vw,17px);max-width:46ch}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 22px;border-radius:14px;font-weight:800;font-size:15px;
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(140deg,var(--accent),var(--accent-2));color:#0A0A0C;box-shadow:0 14px 34px -14px var(--accent)}
+.btn-ghost{background:rgba(255,255,255,.08);border:1px solid var(--line);color:var(--text);backdrop-filter:blur(6px)}
+.hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:12.5px;color:#B9B7B1}
+.hero-meta b{display:block;color:var(--text);font-size:14px;font-weight:800}
+
+/* ---------- ticker ---------- */
+.ticker{
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#0A0A0C;font-weight:800;font-size:13px;overflow:hidden;white-space:nowrap;
+}
+.ticker div{display:inline-block;padding:9px 0;animation:slide 26s linear infinite}
+.ticker span{margin:0 26px;opacity:.92}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+/* ---------- categories ---------- */
+.cats{
+  position:sticky;top:0;z-index:50;
+  background:rgba(8,8,10,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  padding:10px 0;
+}
+.cats-scroll{display:flex;gap:9px;overflow-x:auto;padding:0 16px;scrollbar-width:none}
+.cats-scroll::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;
+  background:#16161B;border:1px solid var(--line);color:#CFCDC7;white-space:nowrap;
+}
+.chip.active{background:var(--accent);color:#0A0A0C;border-color:transparent}
+
+/* ---------- menu ---------- */
+.section-head{display:flex;align-items:center;gap:12px;margin:34px 0 16px}
+.section-head h2{margin:0;font-size:clamp(20px,5.4vw,27px);font-weight:900;letter-spacing:-.3px}
+.section-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.section-head .count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+.card{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .18s ease,border-color .18s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.16)}
+.card-img{position:relative;aspect-ratio:16/11;overflow:hidden;background:#1B1B20}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:10px;inset-inline-start:10px;
+  padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;
+  background:rgba(8,8,10,.72);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);
+}
+.badge.hot{background:var(--accent);color:#0A0A0C;border-color:transparent}
+.card-body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.card-name{font-weight:800;font-size:15.5px;line-height:1.35}
+.price{font-weight:900;font-size:15.5px;color:var(--accent);white-space:nowrap}
+.price small{font-size:11px;color:var(--muted);font-weight:600}
+.card-desc{font-size:12.5px;color:var(--muted);line-height:1.55;margin:0}
+.add{
+  margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px;border-radius:12px;font-weight:800;font-size:13.5px;
+  background:#1D1D23;border:1px solid var(--line);color:var(--text);
+  transition:background .15s ease,color .15s ease;
+}
+.add:hover{background:var(--accent);color:#0A0A0C;border-color:transparent}
+
+/* simple rows for items without photo */
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 2px;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row-name{font-weight:700;font-size:14px}
+.row-desc{font-size:12px;color:var(--muted)}
+.row-right{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.row .price{font-size:14.5px}
+.mini-add{width:34px;height:34px;border-radius:10px;background:#1D1D23;border:1px solid var(--line);font-weight:900;font-size:17px;display:grid;place-items:center}
+
+/* ---------- features ---------- */
+.features{display:grid;grid-template-columns:1fr;gap:12px;margin:38px 0 10px}
+.feature{display:flex;gap:12px;align-items:flex-start;padding:15px;border-radius:16px;background:var(--bg-2);border:1px solid var(--line)}
+.feature .ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;flex:0 0 auto;background:rgba(255,255,255,.06);font-size:18px}
+.feature b{display:block;font-size:14px}
+.feature span{font-size:12.5px;color:var(--muted)}
+
+/* ---------- footer ---------- */
+footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);background:var(--bg-2)}
+.foot-grid{display:flex;flex-direction:column;gap:14px}
+.foot-title{font-weight:900;font-size:16px}
+.foot-line{font-size:13px;color:var(--muted)}
+.foot-line b{color:var(--text);font-weight:700}
+.pablox{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:#6E6E78;letter-spacing:.2px}
+.pablox b{color:#B9A7FF;font-weight:800;letter-spacing:.5px}
+
+/* ---------- cart ---------- */
+.cartbar{
+  position:fixed;inset-inline:12px;bottom:12px;z-index:70;
+  display:none;align-items:center;justify-content:space-between;gap:12px;
+  padding:12px 16px;border-radius:18px;
+  background:linear-gradient(140deg,var(--accent),var(--accent-2));color:#0A0A0C;
+  box-shadow:0 18px 40px -18px rgba(0,0,0,.9);
+  font-weight:900;font-size:14px;
+}
+.cartbar.show{display:flex}
+.cartbar .cb-left{display:flex;align-items:center;gap:9px}
+.cartbar .cb-count{background:rgba(0,0,0,.18);border-radius:999px;padding:3px 10px;font-size:12.5px}
+
+.drawer-bg{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s;z-index:80;backdrop-filter:blur(3px)}
+.drawer-bg.open{opacity:1;pointer-events:auto}
+.drawer{
+  position:fixed;inset-inline:0;bottom:0;z-index:90;
+  background:var(--bg-2);border-top-left-radius:24px;border-top-right-radius:24px;
+  border-top:1px solid var(--line);
+  transform:translateY(102%);transition:transform .3s cubic-bezier(.32,.72,0,1);
+  max-height:92svh;display:flex;flex-direction:column;
+}
+.drawer.open{transform:translateY(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 10px}
+.drawer-head h3{margin:0;font-size:17px;font-weight:900}
+.drawer-body{overflow-y:auto;padding:0 18px 8px}
+.ci{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.ci img{width:54px;height:54px;border-radius:12px;object-fit:cover;flex:0 0 auto}
+.ci-info{flex:1;min-width:0}
+.ci-name{font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ci-price{font-size:12px;color:var(--accent);font-weight:800}
+.qty{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.qty button{width:30px;height:30px;border-radius:9px;background:#1D1D23;border:1px solid var(--line);font-weight:900;font-size:15px}
+.qty span{min-width:16px;text-align:center;font-weight:800;font-size:13.5px}
+.empty{text-align:center;color:var(--muted);font-size:13.5px;padding:26px 0}
+.form{padding:6px 18px 18px;display:grid;gap:9px}
+.form label{font-size:12px;color:var(--muted);font-weight:700}
+.form input,.form textarea{
+  width:100%;padding:12px 14px;border-radius:12px;background:#16161B;
+  border:1px solid var(--line);color:var(--text);font-family:inherit;font-size:14px;
+}
+.form input:focus,.form textarea:focus{outline:0;border-color:var(--accent)}
+.totals{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-top:1px solid var(--line);font-weight:900}
+.totals .t-price{color:var(--accent);font-size:17px}
+.send{
+  margin:0 18px 18px;padding:15px;border-radius:14px;font-weight:900;font-size:15px;
+  background:linear-gradient(140deg,var(--accent),var(--accent-2));color:#0A0A0C;
+  display:flex;align-items:center;justify-content:center;gap:9px;
+}
+.send:disabled{opacity:.45}
+.toast{
+  position:fixed;bottom:92px;inset-inline:0;margin-inline:auto;width:max-content;max-width:86%;
+  padding:10px 18px;border-radius:999px;background:#1D1D23;border:1px solid var(--line);
+  font-size:13px;font-weight:700;z-index:100;opacity:0;transform:translateY(10px);
+  transition:opacity .2s,transform .2s;pointer-events:none;
+}
+.toast.show{opacity:1;transform:none}
+
+.reveal{opacity:0;transform:translateY(14px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
+
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{flex-direction:row;justify-content:space-between;align-items:flex-start}
+  .drawer{left:auto;right:0;width:420px;border-radius:24px 0 0 0;bottom:0;top:0;transform:translateX(102%)}
+  .drawer.open{transform:none}
+  .cartbar{inset-inline:auto;inset-inline-end:20px;bottom:20px;padding-inline:22px}
+}
+@media (min-width:980px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">M</div>
+    <div>
+      <div class="brand-name">عمدة ميلانو</div>
+      <div class="brand-sub">المرج · بيتزا · برجر · باستا</div>
+    </div>
+  </div>
+  <a class="top-call" href="tel:+201105220990">اتصل بينا</a>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" data-hero="hero"></div>
+  <div class="hero-inner">
+    <div class="eyebrow"><span class="dot"></span> مفتوح دلوقتي · 12 الظهر - 3 الفجر</div>
+    <h1>بيتزا إيطالي <em>بمزاج ميلانو</em></h1>
+    <p>عجينة إيطالي مخمرة، صوص طماطم مطبوخ على نار هادية، وموزاريلا بتسيح. والبرجر لحمة بلدي مش مجمدة.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#menu">اطلب دلوقتي 🛒</a>
+      <a class="btn btn-ghost" href="https://wa.me/201105220990" target="_blank" rel="noopener">كلمنا واتساب</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>متاح</b> توصيل للمنطقة</div>
+      <div><b>20-35 دقيقة</b> متوسط وقت التحضير</div>
+      <div><b>01105220990</b> رقم الطلبات</div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker"><div><span>عجينة إيطالي مخمرة ٢٤ ساعة 🍕</span><span>لحمة بلدي مش مجمدة 🥩</span><span>توصيل لكل المرج 🛵</span><span>الأوردر على واتساب 💬</span></div></div>
+
+<nav class="cats"><div class="cats-scroll" id="cats"><button class="chip active" data-go="sec0">بيتزا</button><button class="chip" data-go="sec1">برجر</button><button class="chip" data-go="sec2">ساندوتشات وباستا</button></div></nav>
+
+<main class="wrap" id="menu">
+  <section id="sec0">
+  <div class="section-head"><h2>بيتزا</h2><div class="line"></div><div class="count">4 صنف</div></div>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m1" alt="بيتزا مارجريتا" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بيتزا مارجريتا</div><div class="price">140 <small>ج.م</small></div></div>
+          <p class="card-desc">صوص طماطم إيطالي، موزاريلا وريحان</p>
+          <button class="add" onclick="add('m1')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m2" alt="بيتزا بيبروني" loading="lazy">
+          <span class="badge hot">الأكثر طلباً</span>
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بيتزا بيبروني</div><div class="price">170 <small>ج.م</small></div></div>
+          <p class="card-desc">بيبروني مقرمش وموزاريلا وصوص طماطم</p>
+          <button class="add" onclick="add('m2')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m3" alt="بيتزا ميلانو سبيشال" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بيتزا ميلانو سبيشال</div><div class="price">190 <small>ج.م</small></div></div>
+          <p class="card-desc">سجق، بيبروني، فلفل ألوان وموزاريلا</p>
+          <button class="add" onclick="add('m3')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m4" alt="بيتزا فراخ رانش" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بيتزا فراخ رانش</div><div class="price">175 <small>ج.م</small></div></div>
+          <p class="card-desc">فراخ مشوية مع صوص رانش وموزاريلا</p>
+          <button class="add" onclick="add('m4')">أضف للسلة +</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="sec1">
+  <div class="section-head"><h2>برجر</h2><div class="line"></div><div class="count">2 صنف</div></div>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m5" alt="برجر ميلانو دبل" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">برجر ميلانو دبل</div><div class="price">120 <small>ج.م</small></div></div>
+          <p class="card-desc">قطعتين لحمة بلدي وشيدر وصوص ميلانو</p>
+          <button class="add" onclick="add('m5')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m6" alt="تشيز برجر" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">تشيز برجر</div><div class="price">95 <small>ج.م</small></div></div>
+          <p class="card-desc">لحمة بلدي وجبنة شيدر وصوص خاص</p>
+          <button class="add" onclick="add('m6')">أضف للسلة +</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="sec2">
+  <div class="section-head"><h2>ساندوتشات وباستا</h2><div class="line"></div><div class="count">4 صنف</div></div>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m7" alt="ساندوتش تشيكن كرسبي" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">ساندوتش تشيكن كرسبي</div><div class="price">105 <small>ج.م</small></div></div>
+          <p class="card-desc">فراخ مقرمشة مع صوص حار وكول سلو</p>
+          <button class="add" onclick="add('m7')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m8" alt="بيف باستا" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بيف باستا</div><div class="price">145 <small>ج.م</small></div></div>
+          <p class="card-desc">باستا بصوص كريمي وشرائح لحمة</p>
+          <button class="add" onclick="add('m8')">أضف للسلة +</button>
+        </div>
+      </article>
+    </div>
+    <div class="rows">
+      <div class="row"><div><div class="row-name">بطاطس بالجبن</div><div class="row-desc">بطاطس مقلية بصوص الشيدر</div></div>
+        <div class="row-right"><div class="price">55 <small>ج.م</small></div><button class="mini-add" onclick="add('m9')">+</button></div></div>
+      <div class="row"><div><div class="row-name">كولا</div><div class="row-desc">مثلجة</div></div>
+        <div class="row-right"><div class="price">15 <small>ج.م</small></div><button class="mini-add" onclick="add('m10')">+</button></div></div>
+    </div>
+  </section>
+
+  <div class="features">
+    <div class="feature"><div class="ico">🔥</div><div><b>عجينة مخمرة</b><span>عجينة إيطالي بتخمر ٢٤ ساعة، خفيفة وهشة</span></div></div>
+    <div class="feature"><div class="ico">🛵</div><div><b>توصيل سريع</b><span>بنغطي المرج والمناطق اللي حواليها</span></div></div>
+    <div class="feature"><div class="ico">💬</div><div><b>الأوردر على واتساب</b><span>تطلب في ثانية من غير تطبيقات ولا عمولة</span></div></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-title">عمدة ميلانو</div>
+      <div class="foot-line">شارع محمد نجيب، بجوار كيان — المرج</div>
+      <div class="foot-line">مواعيد العمل: <b>12 الظهر - 3 الفجر</b></div>
+    </div>
+    <div>
+      <div class="foot-line">للطلب والاستفسار: <b>01105220990</b></div>
+      <div class="foot-line">واتساب: <b>01105220990</b></div>
+    </div>
+  </div>
+  <div class="pablox">تصميم <b>PABLOX</b></div>
+</footer>
+
+<div class="cartbar" id="cartbar">
+  <div class="cb-left"><span>🛒</span><span class="cb-count" id="cbCount">0</span><span>الأوردر</span></div>
+  <div id="cbTotal">0 ج.م</div>
+</div>
+
+<div class="drawer-bg" id="bg"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3>أوردرك</h3>
+    <button onclick="closeCart()" style="font-size:22px;line-height:1">✕</button>
+  </div>
+  <div class="drawer-body" id="items"></div>
+  <div class="form">
+    <label for="nm">الاسم</label>
+    <input id="nm" placeholder="اسمك" autocomplete="name">
+    <label for="ph">رقم الموبايل</label>
+    <input id="ph" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel">
+    <label for="ad">العنوان</label>
+    <input id="ad" placeholder="الشارع / علامة مميزة" autocomplete="street-address">
+    <label for="nt">ملاحظات</label>
+    <input id="nt" placeholder="مثلاً: من غير بصل">
+  </div>
+  <div class="totals"><span>الإجمالي</span><span class="t-price" id="total">0 ج.م</span></div>
+  <button class="send" id="send" onclick="sendOrder()">أرسل الأوردر على واتساب 💬</button>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const WA="201105220990";
+const ITEMS={"m1": {"n": "بيتزا مارجريتا", "p": 140, "i": "m1"}, "m2": {"n": "بيتزا بيبروني", "p": 170, "i": "m2"}, "m3": {"n": "بيتزا ميلانو سبيشال", "p": 190, "i": "m3"}, "m4": {"n": "بيتزا فراخ رانش", "p": 175, "i": "m4"}, "m5": {"n": "برجر ميلانو دبل", "p": 120, "i": "m5"}, "m6": {"n": "تشيز برجر", "p": 95, "i": "m6"}, "m7": {"n": "ساندوتش تشيكن كرسبي", "p": 105, "i": "m7"}, "m8": {"n": "بيف باستا", "p": 145, "i": "m8"}, "m9": {"n": "بطاطس بالجبن", "p": 55, "i": ""}, "m10": {"n": "كولا", "p": 15, "i": ""}};
+const cart={};
+const fmt=n=>n.toLocaleString('en-US')+" ج.م";
+
+function add(id){
+  cart[id]=(cart[id]||0)+1;
+  render();toast("اتضاف للسلة ✓");
+  if(navigator.vibrate)navigator.vibrate(12);
+}
+function dec(id){
+  if(!cart[id])return;
+  cart[id]--;if(cart[id]<=0)delete cart[id];
+  render();
+}
+function render(){
+  const ids=Object.keys(cart);
+  let total=0,count=0;
+  ids.forEach(id=>{total+=ITEMS[id].p*cart[id];count+=cart[id]});
+  const bar=document.getElementById('cartbar');
+  document.getElementById('cbCount').textContent=count;
+  document.getElementById('cbTotal').textContent=fmt(total);
+  document.getElementById('total').textContent=fmt(total);
+  bar.classList.toggle('show',count>0);
+  const box=document.getElementById('items');
+  if(!ids.length){box.innerHTML='<div class="empty">السلة فاضية.. اختار من المنيو فوق 👆</div>';}
+  else{
+    box.innerHTML=ids.map(id=>{
+      const it=ITEMS[id];
+      return `<div class="ci">
+        <img src="${it.i}.jpg" alt="${it.n}">
+        <div class="ci-info"><div class="ci-name">${it.n}</div><div class="ci-price">${fmt(it.p)}</div></div>
+        <div class="qty"><button onclick="dec('${id}')">−</button><span>${cart[id]}</span><button onclick="add('${id}')">+</button></div>
+      </div>`;
+    }).join('');
+  }
+  document.getElementById('send').disabled=!ids.length;
+}
+function openCart(){document.getElementById('drawer').classList.add('open');document.getElementById('bg').classList.add('open');render();}
+function closeCart(){document.getElementById('drawer').classList.remove('open');document.getElementById('bg').classList.remove('open');}
+function toast(m){
+  const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');
+  clearTimeout(window._tt);window._tt=setTimeout(()=>t.classList.remove('show'),1400);
+}
+function sendOrder(){
+  const ids=Object.keys(cart);
+  if(!ids.length)return;
+  const nm=document.getElementById('nm').value.trim();
+  const ph=document.getElementById('ph').value.trim();
+  const ad=document.getElementById('ad').value.trim();
+  const nt=document.getElementById('nt').value.trim();
+  if(!nm||!ph||!ad){toast("اكتب الاسم والرقم والعنوان 🙏");return;}
+  let total=0;
+  let lines=["*أوردر جديد من موقع عمدة ميلانو*",""];
+  ids.forEach((id,i)=>{
+    const it=ITEMS[id];const sub=it.p*cart[id];total+=sub;
+    lines.push(`${i+1}. ${it.n} × ${cart[id]} = ${fmt(sub)}`);
+  });
+  lines.push("","الإجمالي: *"+fmt(total)+"*","","الاسم: "+nm,"الموبايل: "+ph,"العنوان: "+ad);
+  if(nt)lines.push("ملاحظات: "+nt);
+  const url="https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n"));
+  window.open(url,'_blank');
+}
+document.getElementById('cartbar').onclick=openCart;
+document.getElementById('bg').onclick=closeCart;
+document.querySelectorAll('.chip').forEach(c=>{
+  c.onclick=()=>{
+    document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
+    c.classList.add('active');
+    const el=document.getElementById(c.dataset.go);
+    if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-118,behavior:'smooth'});
+  };
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+render();
+</script>
+<script src="imgdata1.js"></script>
+<script src="imgdata2.js"></script>
+<script src="imgdata3.js"></script>
+<script>document.querySelectorAll("[data-img]").forEach(function(e){var k=e.getAttribute("data-img");if(window.IMGDATA&&IMGDATA[k])e.src=IMGDATA[k];});document.querySelectorAll("[data-hero]").forEach(function(e){var k=e.getAttribute("data-hero");if(window.IMGDATA&&IMGDATA[k])e.style.backgroundImage="url("+IMGDATA[k]+")";});</script>
+</body>
+</html>

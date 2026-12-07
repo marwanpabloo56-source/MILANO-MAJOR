@@ -394,12 +394,28 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
           <button class="add" onclick="add('m8')">أضف للسلة +</button>
         </div>
       </article>
-    </div>
-    <div class="rows">
-      <div class="row"><div><div class="row-name">بطاطس بالجبن</div><div class="row-desc">بطاطس مقلية بصوص الشيدر</div></div>
-        <div class="row-right"><div class="price">55 <small>ج.م</small></div><button class="mini-add" onclick="add('m9')">+</button></div></div>
-      <div class="row"><div><div class="row-name">كولا</div><div class="row-desc">مثلجة</div></div>
-        <div class="row-right"><div class="price">15 <small>ج.م</small></div><button class="mini-add" onclick="add('m10')">+</button></div></div>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m9" alt="بطاطس بالجبن" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بطاطس بالجبن</div><div class="price">55 <small>ج.م</small></div></div>
+          <p class="card-desc">بطاطس مقلية بصوص الشيدر</p>
+          <button class="add" onclick="add('m9')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="m10" alt="كولا" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">كولا</div><div class="price">15 <small>ج.م</small></div></div>
+          <p class="card-desc">مثلجة</p>
+          <button class="add" onclick="add('m10')">أضف للسلة +</button>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -455,7 +471,7 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
 
 <script>
 const WA="201105220990";
-const ITEMS={"m1": {"n": "بيتزا مارجريتا", "p": 140, "i": "m1"}, "m2": {"n": "بيتزا بيبروني", "p": 170, "i": "m2"}, "m3": {"n": "بيتزا ميلانو سبيشال", "p": 190, "i": "m3"}, "m4": {"n": "بيتزا فراخ رانش", "p": 175, "i": "m4"}, "m5": {"n": "برجر ميلانو دبل", "p": 120, "i": "m5"}, "m6": {"n": "تشيز برجر", "p": 95, "i": "m6"}, "m7": {"n": "ساندوتش تشيكن كرسبي", "p": 105, "i": "m7"}, "m8": {"n": "بيف باستا", "p": 145, "i": "m8"}, "m9": {"n": "بطاطس بالجبن", "p": 55, "i": ""}, "m10": {"n": "كولا", "p": 15, "i": ""}};
+const ITEMS={"m1": {"n": "بيتزا مارجريتا", "p": 140, "i": "m1"}, "m2": {"n": "بيتزا بيبروني", "p": 170, "i": "m2"}, "m3": {"n": "بيتزا ميلانو سبيشال", "p": 190, "i": "m3"}, "m4": {"n": "بيتزا فراخ رانش", "p": 175, "i": "m4"}, "m5": {"n": "برجر ميلانو دبل", "p": 120, "i": "m5"}, "m6": {"n": "تشيز برجر", "p": 95, "i": "m6"}, "m7": {"n": "ساندوتش تشيكن كرسبي", "p": 105, "i": "m7"}, "m8": {"n": "بيف باستا", "p": 145, "i": "m8"}, "m9": {"n": "بطاطس بالجبن", "p": 55, "i": "m9"}, "m10": {"n": "كولا", "p": 15, "i": "m10"}};
 const cart={};
 const fmt=n=>n.toLocaleString('en-US')+" ج.م";
 

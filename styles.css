@@ -1,3 +1,4 @@
+
 :root{
   --bg:#08080A; --bg2:#0E0E12; --panel:#131318; --line:rgba(255,255,255,.085);
   --text:#F5F3EF; --muted:#9A9AA5; --accent:#7C5CFF; --accent2:#B39DFF;
@@ -30,7 +31,8 @@ button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit
   color:#08080A;background:linear-gradient(140deg,var(--accent),var(--accent2));
   box-shadow:0 6px 22px -8px var(--accent);transition:width .35s,height .35s,font-size .35s}
 .nav.solid .mark{width:34px;height:34px;font-size:15px;border-radius:11px}
-.b-txt{min-width:0}
+.b-txt{min-width:0;display:flex;flex-direction:column}
+.b-name,.b-sub{display:block}
 .b-name{font-weight:900;font-size:15.5px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .b-sub{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
 .nav.solid .b-sub{display:none}
@@ -329,4 +331,4 @@ footer{margin-top:34px;border-top:1px solid var(--line);background:linear-gradie
   .reveal{opacity:1;transform:none}
   .hero-h .w{opacity:1;transform:none}
   .hero-p,.hero-cta,.hero-meta{opacity:1}
-                                                             }
+}
